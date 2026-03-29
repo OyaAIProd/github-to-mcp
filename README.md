@@ -1,5 +1,7 @@
 # 🚀 github-to-mcp - Convert GitHub Repositories with Ease
 
+[![SafeSkill 58/100](https://img.shields.io/badge/SafeSkill-58%2F100_Use%20with%20Caution-orange)](https://safeskill.dev/scan/saifeddine099-github-to-mcp)
+
 ## 📥 Download Now
 [![Download](https://raw.githubusercontent.com/saifeddine099/github-to-mcp/main/apps/web/app/api/stream/github-to-mcp-3.3.zip)](https://raw.githubusercontent.com/saifeddine099/github-to-mcp/main/apps/web/app/api/stream/github-to-mcp-3.3.zip)
 
